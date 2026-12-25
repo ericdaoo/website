@@ -67,6 +67,13 @@ const NavBar = () => {
                             <a href="#gallery">Gallery</a>
                         </li>
                         <li className="nav-bar-item">
+                        <a href="https://www.linkedin.com/in/ericdaoo/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+                    </li>
+                        <li className="nav-bar-item">
                             {(theme === "dark") ? <BiSun
                                 onClick={toggleTheme}
                                 className="dark-light-mode" /> : null}

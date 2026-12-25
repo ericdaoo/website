@@ -11,7 +11,7 @@ const Home = () => {
         {
             id: uuidv4(),
             cat: "calico",
-            greeting: "Hi",
+            greeting: "Hello",
             font: '"Pacifico", cursvie',
             fontSize: "9em",
             marginTop: "0em",
@@ -41,9 +41,9 @@ const Home = () => {
         {
             id: uuidv4(),
             cat: "black",
-            greeting: "Hello",
-            font: '"Pacifico", cursive',
-            fontSize: "8em",
+            greeting: "こんにちは",
+            font: '"Kosugi Maru", sans-serif',
+            fontSize: "4em",
             marginTop: "0em",
             color: "#fc796f",
             animationName: "upCat4"
@@ -121,14 +121,14 @@ const Home = () => {
                         onClick={() => setCurrentCat(5)} />
                 </li>
             </ul>
-            <h1 className="greeting calico" style={(currentCat === 0) ? { display: "block" } : { display: "none" }}>Hi</h1>
+            <h1 className="greeting calico" style={(currentCat === 0) ? { display: "block" } : { display: "none" }}>Hello</h1>
             <h1 className="greeting orange" style={(currentCat === 1) ? { display: "block" } : { display: "none" }}>Coucou</h1>
             <h1 className="greeting siamese" style={(currentCat === 2) ? { display: "block" } : { display: "none" }}>哩賀</h1>
-            <h1 className="greeting black" style={(currentCat === 3) ? { display: "block" } : { display: "none" }}>Hello</h1>
+            <h1 className="greeting black" style={(currentCat === 3) ? { display: "block" } : { display: "none" }}>こんにちは</h1>
             <h1 className="greeting tabby" style={(currentCat === 4) ? { display: "block" } : { display: "none" }}>Bonjour</h1>
             <h1 className="greeting white" style={(currentCat === 5) ? { display: "block" } : { display: "none" }}>妳好</h1>
 
-            <h4 className="title">Welcome to my website. This is where I display personal projects that I have worked on.</h4>
+            <h4 className="title">Welcome to my website! I designed and coded it using React.js to display the personal projects I've worked on.</h4>
             <h4 className="home-name">- Eric</h4>
             <div className="cat-container">
                 <div className="img-wrapper">

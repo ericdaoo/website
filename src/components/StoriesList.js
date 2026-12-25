@@ -39,7 +39,7 @@ const StoriesList = () => {
             state: "",
             theme: "Security in Websites (Prevention of SQL Injections, DOS attacks, etc.), Dogs in Taiwan",
             tools: "Node.js, Express.js (REST API), OAUTH authentication, SQL, JSON Web Tokens",
-            color: "color-fade-2c 5s infinite alternate",
+            color: "color-fade-2d 5s infinite alternate",
             iconFade: "icon-fade 5s infinite alternate"
         },
         {
@@ -49,8 +49,20 @@ const StoriesList = () => {
             state: "",
             theme: "Cybercrime (E-commerce Scam Websites), Taiwan, China",
             tools: "Python, Data Mining, Web scraping, Pandas, NLP, Sci-kit Machine Learning",
-            color: "color-fade-2d 5s infinite alternate",
+            color: "color-fade-2c 5s infinite alternate",
             iconFade: "icon-fade 5s infinite alternate"
+        },
+                {
+            id: uuidv4(),
+            show: false,
+            title: "NYC Dating Calc",
+            emoji: "💌",
+            state: "[IN BETA]",
+            theme: "Probability, Self-Reflection, Notions of Love",
+            tools: "Javascript, Web-app Design, US Census Data, In-person Interviews",
+            color: "color-fade-2c 5s infinite alternate",
+            iconFade: "icon-fade 5s infinite alternate",
+            url: "https://nycdatingcalc.com"
         }
 
     ])
@@ -87,6 +99,11 @@ const StoriesList = () => {
         )
         document.body.style.overflowY = "auto";
     }
+
+    const orderedStories = [
+    stories[4],
+    ...stories.slice(0, 4)
+];
 
     // const elementRef1 = useRef();
     // const elementRef2 = useRef();
@@ -201,11 +218,18 @@ const StoriesList = () => {
                 /> : null}
 
                 <ul className="story-list">
-                    {stories.map(story => (
+                    {orderedStories.map(story => (
                         <div className="story-item"
                             key={story.id}
                             style={{ animation: story.color }}
-                            onClick={() => storyHandler(story.id)}>
+                            onClick={() => {
+                            if (story.url) {
+                                window.open(story.url, "_blank", "noopener,noreferrer");
+                            } else {
+                                storyHandler(story.id);
+                            }
+}}
+                            >
                             <p className="story-title" style={{ animation: story.color }}>{story.title}</p>
                             <div className="story-emoji-container">
                                 <h2 className="story-emoji-contents" key={story.id} style={{ animation: story.iconFade }} >{story.emoji}</h2>

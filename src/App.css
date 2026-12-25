@@ -500,8 +500,8 @@ h2.line-color {
 }
 
 .black {
-  font-family: "Pacifico", "cursvie";
-  font-size: 8em;
+  font-family: "Kosugi Maru", "sans-serif";
+  font-size: 6em;
   margin: 0;
   color: #fc796f;
 }
@@ -550,9 +550,9 @@ h2.line-color {
   }
 
   .black {
-    font-family: "Pacifico", "cursvie";
-    font-size: 6em;
-    margin: 0;
+    font-family: "Kosugi Maru", "sans-serif";
+    font-size: 3em;
+    /* margin: 0; */
     color: #fc796f;
   }
 
@@ -805,7 +805,7 @@ h2.line-color {
 
 @keyframes color-fade-2a {
   0% {
-    color: rgba(134, 134, 134, 0.3);
+    color: rgb(255, 124, 174);
   }
 
   /* 50% {color: rgb(8, 153, 146);} */
@@ -816,7 +816,7 @@ h2.line-color {
 
 @keyframes color-fade-2b {
   0% {
-    color: rgba(185, 255, 234, .30);
+    color: rgb(185, 255, 234);
   }
 
   /* 50% {color: rgb(8, 153, 146);} */
@@ -827,7 +827,7 @@ h2.line-color {
 
 @keyframes color-fade-2c {
   0% {
-    color: rgba(185, 230, 255, 0.3);
+    color: rgb(101, 201, 255)
   }
 
   /* 50% {color: rgb(8, 153, 146);} */
@@ -838,7 +838,7 @@ h2.line-color {
 
 @keyframes color-fade-2d {
   0% {
-    color: rgba(255, 219, 185, .30);
+    color: rgb(255, 219, 185);
   }
 
   /* 50% {color: rgb(8, 153, 146);} */
@@ -850,7 +850,7 @@ h2.line-color {
 /* There is a possibility of this icon fade and the border and text color fade becoming out of sync. So, that might be something I need to fix later by just doing an opacity fade for the entire story div  */
 @keyframes icon-fade {
   0% {
-    opacity: 0
+    opacity: .30
   }
 
   100% {
